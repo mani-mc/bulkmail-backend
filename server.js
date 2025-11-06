@@ -9,7 +9,10 @@ const EmailHistory = require("./models/EmailHistory");
 const app = express();
 app.use(
   cors({
-    origin: ["http://localhost:5173"], // your deployed frontend URL
+    origin: [
+      "http://localhost:5173",
+      "https://bulkmail-website-indol.vercel.app/",
+    ], // your deployed frontend URL
     methods: ["GET", "POST"],
     credentials: true, // optional, if using cookies/auth
   })
